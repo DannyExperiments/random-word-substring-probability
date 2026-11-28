@@ -1,5 +1,6 @@
 # Exact substring probability for two independent random words
 
+[![Lean · delimiters and cover counts](https://github.com/DannyExperiments/random-word-substring-probability/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/random-word-substring-probability/actions/workflows/lean.yml)
 [![Repository verification](https://github.com/DannyExperiments/random-word-substring-probability/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/random-word-substring-probability/actions/workflows/verify.yml) [![Replay verification](https://github.com/DannyExperiments/random-word-substring-probability/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/random-word-substring-probability/actions/workflows/replay.yml) [![PDF build](https://github.com/DannyExperiments/random-word-substring-probability/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/random-word-substring-probability/actions/workflows/pdf.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24572575.svg)](https://doi.org/10.5281/zenodo.24572575)
 
@@ -24,3 +25,7 @@ The exact result addresses the Shamir-language question. The source's wildcard v
 [Mathematical audit](audits/public_safe_reports/MATHEMATICAL_AUDIT.md) · [Literature audit](audits/public_safe_reports/LITERATURE_AUDIT.md) · [Scope](CLAIM_SCOPE_AND_LIMITATIONS.md) · [AI disclosure](AI_DISCLOSURE.md) · [Status](STATUS.md)
 
 [Release v1.0.0](https://github.com/DannyExperiments/random-word-substring-probability/releases/tag/v1.0.0) · [Version DOI](https://doi.org/10.5281/zenodo.24572575) · [Citation](CITATION.cff)
+
+## Lean verification
+
+Lean proves that prefixing an encoded block introduces exactly one occurrence of the delimiter 11 and shifts every old occurrence by the block length, for arbitrary payloads and continuations. For any edge list and assignment list, if covered edges have d+1 nonmatching completions and uncovered edges have d, the aggregate nonmatching count modulo d recovers the number of covers whenever that number is less than d. The interpretation as a probability, the complexity reduction and approximation algorithm are in the paper. [Lean source and replay](formalization/README.md)
